@@ -482,7 +482,7 @@ const box = () => $('quiz');
    - Bila halaman ini disajikan oleh Apps Script (doGet), google.script.run dipakai otomatis.
    - Bila dihosting di GitHub Pages, isi API dengan URL deployment yang berakhiran /exec.
    Body fetch sengaja berupa teks biasa (bukan application/json) agar tidak memicu preflight CORS. */
-const API = 'GANTI_DENGAN_URL_EXEC_DEPLOYMENT_ANDA';
+const API = 'https://script.google.com/macros/s/AKfycbyZONHFIvFXOaFvzAppnVju5HZf-U_g4m6Feg5xy-McUBFYqhLqlOQVpCXGYlsA4Wc/exec';
 function call(fn, args, ok, fail) {
   if (window.google && google.script && google.script.run) {
     const run = google.script.run.withSuccessHandler(ok).withFailureHandler(e => fail({message: e && e.message}));
